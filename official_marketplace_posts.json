@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-09T01:25:23.127912+00:00",
-  "count": 74,
+  "generated_at": "2026-12-09T13:26:33.689136+00:00",
+  "count": 73,
   "channels": [
     {
       "source_name": "OFFICIAL: Ozon Marketplace TG",
@@ -40,13 +40,25 @@
       "source_name": "OFFICIAL: WB Partners TG",
       "username": "wbsellerofficial",
       "marketplace": "wildberries",
+      "post_id": "7027",
+      "title": "Проверьте, кому доступен ваш кабинет Wildberries Браузерные расширения (плагины) могут получить доступ ко всем данным личного кабинета и менять их отображение. Если передать плагин...",
+      "text": "Проверьте, кому доступен ваш кабинет Wildberries Браузерные расширения (плагины) могут получить доступ ко всем данным личного кабинета и менять их отображение. Если передать плагину персональный токен WB API, сторонний сервис сможет регулярно выгружать данные магазина без вашего ведома и отправлять их третьим лицам. Чтобы защитить кабинет: 🟣 Не передавайте персональные токены аутентификации браузерным плагинам и третьим лицам. Используйте их только для собственных сервисов. 🟣 Сторонние программы подключайте через публичный API, сервисы из Каталога — по сервисному токену или OAuth 2.0. 🟣 Проверьте токены в разделе «Интеграции по API»: там указаны их тип, название и дата последнего использования. Заметили действия, которых не совершали? Сначала проверьте, не выполняли ли их сотрудники или разработчики интеграций. Если нет — выпустите новые токены, обновите их в настройках систем и удалите старые, когда данные начнут поступать по новым. Затем напишите в поддержку: «Безопасность личного кабинета» → «Несанкционированный вход». WB Партнёры: в МАХ и WB Chat",
+      "link": "https://t.me/wbsellerofficial/7027",
+      "published_at": "2026-12-09T12:03:01+00:00",
+      "content_hash": "a98b0064508ce728a9b9848d32f5c5b580a006a795e1e712f4c20b5b126e3e5f",
+      "fetched_at": "2026-12-09T13:26:32.364093+00:00"
+    },
+    {
+      "source_name": "OFFICIAL: WB Partners TG",
+      "username": "wbsellerofficial",
+      "marketplace": "wildberries",
       "post_id": "7026",
       "title": "Продвигайте товары прямо в ответах на отзывы и вопросы Теперь покупатели могут переходить по кликабельным артикулам не только из карточки товара, но и из раздела «Отзывы и вопросы»...",
       "text": "Продвигайте товары прямо в ответах на отзывы и вопросы Теперь покупатели могут переходить по кликабельным артикулам не только из карточки товара, но и из раздела «Отзывы и вопросы». Укажите артикул нужного товара в ответе на отзыв или вопрос — Wildberries автоматически сделает его кликабельным. Покупатель сможет перейти по нему и посмотреть рекомендованный товар. Это поможет рассказать о других товарах вашего ассортимента и привлечь к ним внимание. Функция доступна продавцам с подпиской «Джем» на тарифе «Продвинутый» или «Премиальный», а также тем, кто подключил опцию «Продвинутая подписка Джем» в конструкторе тарифов. WB Партнёры: в МАХ и WB Chat",
       "link": "https://t.me/wbsellerofficial/7026",
       "published_at": "2026-12-08T15:33:01+00:00",
       "content_hash": "a042562230739ee90dc399c00fd9a5dcaed6ac5b69e834cb2c1406afc650f700",
-      "fetched_at": "2026-12-09T01:25:21.258989+00:00"
+      "fetched_at": "2026-12-09T13:26:32.363772+00:00"
     },
     {
       "source_name": "OFFICIAL: Yandex Market API TG",
@@ -58,7 +70,7 @@
       "link": "https://t.me/yandex_market_api/310",
       "published_at": "2026-12-08T15:03:00+00:00",
       "content_hash": "1acb083d441098d0173d76a97f7058ffcd625637f248a61367992c8b638ee484",
-      "fetched_at": "2026-12-09T01:25:23.126977+00:00"
+      "fetched_at": "2026-12-09T13:26:33.688142+00:00"
     },
     {
       "source_name": "OFFICIAL: WB Partners TG",
@@ -70,7 +82,7 @@
       "link": "https://t.me/wbsellerofficial/7025",
       "published_at": "2026-12-08T14:57:01+00:00",
       "content_hash": "c4503b345b7906730647cee27a3888a617fb14c201d11350f9e17d55406b999e",
-      "fetched_at": "2026-12-09T01:25:21.258818+00:00"
+      "fetched_at": "2026-12-09T13:26:32.363531+00:00"
     },
     {
       "source_name": "OFFICIAL: Yandex Market Sellers TG",
@@ -82,7 +94,7 @@
       "link": "https://t.me/market_marketplace/2872",
       "published_at": "2026-12-08T14:26:07+00:00",
       "content_hash": "a3e557da105a0d58960c232bf78f0ee07f42126d6a98b416f487b90393f328c0",
-      "fetched_at": "2026-12-09T01:25:22.526312+00:00"
+      "fetched_at": "2026-12-09T13:26:33.286644+00:00"
     },
     {
       "source_name": "OFFICIAL: WB Partners TG",
@@ -90,11 +102,11 @@
       "marketplace": "wildberries",
       "post_id": "7024",
       "title": "🎄 Традиционный новогодний стрим от RWB Среда: итоги 2026 и новый старт на WB в 2027 🎄 16 декабря эксперты e-com вновь соберутся в одном эфире, чтобы разобрать, как начать новый год...",
-      "text": "🎄 Традиционный новогодний стрим от RWB Среда: итоги 2026 и новый старт на WB в 2027 🎄 16 декабря эксперты e-com вновь соберутся в одном эфире, чтобы разобрать, как начать новый год с максимальной прибылью. Что будет полезного для бизнеса: 🟣 Тренды e-commerce и продвижения. 🟣 Обновления на портале продавцов. 🟣 Автоматизация, ИИ-агенты, работа с брендом и многое другое. Спикеры: ➡️ Анастасия Стукалова , директор по развитию стратегии продаж и селлеров RWB. ➡️ Ксения Кубышина, руководитель отдела управления рекламой XWAY. ➡️ Павел Михайлов, маркетолог, руководитель SEOREMICA. ➡️ Егор Семьянов, директор по продукту портала продавцов RWB. ➡️ Анастасия Сычёва, замдиректора IT-департамента RWB. ➡️ Александр Смирнов, директор новых цифровых платформ RWB. ➡️ Юлия Полетаева , директор департамента реализации проектов поддержки предпринимательства RWB. 🎁 Среди участников разыграем подарки. Присоединяйтесь, чтобы спланировать 2027 год заранее WB Партнёры: в МАХ и WB Chat",
+      "text": "🎄 Традиционный новогодний стрим от RWB Среда: итоги 2026 и новый старт на WB в 2027 🎄 16 декабря эксперты e-com вновь соберутся в одном эфире, чтобы разобрать, как начать новый год с максимальной прибылью. Что будет полезного для бизнеса: 🟣 Тренды e-commerce и продвижения. 🟣 Обновления на портале продавцов. 🟣 Автоматизация, ИИ-агенты, работа с брендом и многое другое. Спикеры: ➡️ Анастасия Стукалова , директор по развитию стратегии продаж и селлеров RWB Медиа. ➡️ Ксения Кубышина, руководитель отдела управления рекламой XWAY. ➡️ Павел Михайлов, маркетолог, руководитель SEOREMICA. ➡️ Егор Семьянов, директор по продукту портала продавцов RWB. ➡️ Анастасия Сычёва, замдиректора IT-департамента RWB. ➡️ Александр Смирнов, директор новых цифровых платформ RWB. ➡️ Юлия Полетаева , директор департамента реализации проектов поддержки предпринимательства RWB. 🎁 Среди участников разыграем подарки. Присоединяйтесь, чтобы спланировать 2027 год заранее WB Партнёры: в МАХ и WB Chat",
       "link": "https://t.me/wbsellerofficial/7024",
       "published_at": "2026-12-08T14:01:26+00:00",
-      "content_hash": "c96625744baf997609f81d5e4996d8566bee3debdab821a90b0b0e610d1a54f8",
-      "fetched_at": "2026-12-09T01:25:21.258653+00:00"
+      "content_hash": "b487fb01c00e8e09f371d599faa0af9107914eb727bdf4b1ad80e2fe5c208019",
+      "fetched_at": "2026-12-09T13:26:32.363290+00:00"
     },
     {
       "source_name": "OFFICIAL: Ozon Marketplace TG",
@@ -106,7 +118,7 @@
       "link": "https://t.me/ozonmarketplace/3403",
       "published_at": "2026-12-08T13:35:08+00:00",
       "content_hash": "9d9ebcb274c927d17b8a42d846876ef5829a9f827398c00c810cd51d1d53f1b3",
-      "fetched_at": "2026-12-09T01:25:20.508042+00:00"
+      "fetched_at": "2026-12-09T13:26:31.856953+00:00"
     },
     {
       "source_name": "OFFICIAL: WB Partners TG",
@@ -118,7 +130,7 @@
       "link": "https://t.me/wbsellerofficial/7023",
       "published_at": "2026-12-08T13:13:53+00:00",
       "content_hash": "9e3a134b8cc243d083458bf631957ba94a40e00997bcbc82a5b93607d01b2fa5",
-      "fetched_at": "2026-12-09T01:25:21.258382+00:00"
+      "fetched_at": "2026-12-09T13:26:32.362873+00:00"
     },
     {
       "source_name": "OFFICIAL: WB Partners TG",
@@ -130,7 +142,7 @@
       "link": "https://t.me/wbsellerofficial/7022",
       "published_at": "2026-12-08T11:37:40+00:00",
       "content_hash": "2b391a9b3bf918c50a583f52a5535a5fe2cec7c63680d92e06b0d3b6476402f3",
-      "fetched_at": "2026-12-09T01:25:21.258209+00:00"
+      "fetched_at": "2026-12-09T13:26:32.362657+00:00"
     },
     {
       "source_name": "OFFICIAL: Ozon Marketplace TG",
@@ -142,7 +154,7 @@
       "link": "https://t.me/ozonmarketplace/3402",
       "published_at": "2026-12-08T11:01:47+00:00",
       "content_hash": "7ac470b3558fada8dd51259ceaa10c1e7336048ace06bf9af51a7d0c675b80e5",
-      "fetched_at": "2026-12-09T01:25:20.507809+00:00"
+      "fetched_at": "2026-12-09T13:26:31.856593+00:00"
     },
     {
       "source_name": "OFFICIAL: Ozon Marketplace TG",
@@ -154,7 +166,7 @@
       "link": "https://t.me/ozonmarketplace/3401",
       "published_at": "2026-12-07T14:28:21+00:00",
       "content_hash": "572b5a08bd4f9da72c1a886bc1adeb76a0426875c58ff5a9f0e8ea58d3784aa2",
-      "fetched_at": "2026-12-09T01:25:20.507614+00:00"
+      "fetched_at": "2026-12-09T13:26:31.856291+00:00"
     },
     {
       "source_name": "OFFICIAL: WB Partners TG",
@@ -166,7 +178,7 @@
       "link": "https://t.me/wbsellerofficial/7020",
       "published_at": "2026-12-07T13:17:14+00:00",
       "content_hash": "b6fb5f67e1575f49fb2c433ff3116ad6a00a678afc411aebcbf40906b70bfbcf",
-      "fetched_at": "2026-12-09T01:25:21.257893+00:00"
+      "fetched_at": "2026-12-09T13:26:32.362183+00:00"
     },
     {
       "source_name": "OFFICIAL: Ozon Marketplace TG",
@@ -178,7 +190,7 @@
       "link": "https://t.me/ozonmarketplace/3400",
       "published_at": "2026-12-07T11:55:54+00:00",
       "content_hash": "dc22f13b4f0f949b169fa615bb8df8cdcda9fd1b49d2e4f0e37cc7b0499ca068",
-      "fetched_at": "2026-12-09T01:25:20.507413+00:00"
+      "fetched_at": "2026-12-09T13:26:31.855976+00:00"
     },
     {
       "source_name": "OFFICIAL: WB Partners TG",
@@ -190,7 +202,7 @@
       "link": "https://t.me/wbsellerofficial/7019",
       "published_at": "2026-12-07T09:03:01+00:00",
       "content_hash": "ee743fba6988687525e7d4ec7d43988f7fc0b61d0b96ebfaa8f0a89eeb4d6478",
-      "fetched_at": "2026-12-09T01:25:21.257750+00:00"
+      "fetched_at": "2026-12-09T13:26:32.361972+00:00"
     },
     {
       "source_name": "OFFICIAL: WB Partners TG",
@@ -202,7 +214,7 @@
       "link": "https://t.me/wbsellerofficial/7018",
       "published_at": "2026-12-06T11:03:01+00:00",
       "content_hash": "9d029ea0bd399812d12bc8abfde441b169252426e07a4ed540965cd82875a2c0",
-      "fetched_at": "2026-12-09T01:25:21.257541+00:00"
+      "fetched_at": "2026-12-09T13:26:32.361660+00:00"
     },
     {
       "source_name": "OFFICIAL: Ozon Marketplace TG",
@@ -214,7 +226,7 @@
       "link": "https://t.me/ozonmarketplace/3399",
       "published_at": "2026-12-05T09:07:22+00:00",
       "content_hash": "17cb5ba2cf403c52717d12fe3b18aeb9ef4e88ea2dd099c6761f75703e230d61",
-      "fetched_at": "2026-12-09T01:25:20.507167+00:00"
+      "fetched_at": "2026-12-09T13:26:31.855616+00:00"
     },
     {
       "source_name": "OFFICIAL: Ozon Marketplace TG",
@@ -226,7 +238,7 @@
       "link": "https://t.me/ozonmarketplace/3398",
       "published_at": "2026-12-04T15:21:20+00:00",
       "content_hash": "39e019b804c16488762e5b2a957937b81078a6dd1a62a5708f3a424e96186416",
-      "fetched_at": "2026-12-09T01:25:20.506706+00:00"
+      "fetched_at": "2026-12-09T13:26:31.854892+00:00"
     },
     {
       "source_name": "OFFICIAL: WB Partners TG",
@@ -238,7 +250,7 @@
       "link": "https://t.me/wbsellerofficial/7017",
       "published_at": "2026-12-04T14:32:29+00:00",
       "content_hash": "ca6e409a2141966123338442f4db9ea0106f5e674fca2947e2e4af36969d59da",
-      "fetched_at": "2026-12-09T01:25:21.257212+00:00"
+      "fetched_at": "2026-12-09T13:26:32.361186+00:00"
     },
     {
       "source_name": "OFFICIAL: WB Partners TG",
@@ -250,7 +262,7 @@
       "link": "https://t.me/wbsellerofficial/7015",
       "published_at": "2026-12-04T12:00:46+00:00",
       "content_hash": "c4eb4b05d564956c17b6cf566b61fa05a384a89d0dd8190986cc15a285617454",
-      "fetched_at": "2026-12-09T01:25:21.256724+00:00"
+      "fetched_at": "2026-12-09T13:26:32.360489+00:00"
     },
     {
       "source_name": "OFFICIAL: Ozon Marketplace TG",
@@ -262,7 +274,7 @@
       "link": "https://t.me/ozonmarketplace/3397",
       "published_at": "2026-12-04T11:12:55+00:00",
       "content_hash": "3db5bbd899c1246763b36e8418c576053a0d315fbb9b0e2acbfaec3002b78da2",
-      "fetched_at": "2026-12-09T01:25:20.506463+00:00"
+      "fetched_at": "2026-12-09T13:26:31.854521+00:00"
     },
     {
       "source_name": "OFFICIAL: WB Partners TG",
@@ -274,7 +286,7 @@
       "link": "https://t.me/wbsellerofficial/7014",
       "published_at": "2026-12-04T10:30:23+00:00",
       "content_hash": "e064e27a4f03da8402b60d82f0b9bfc49971f9cd80a8dcea8f0488d61e68bb34",
-      "fetched_at": "2026-12-09T01:25:21.256530+00:00"
+      "fetched_at": "2026-12-09T13:26:32.360194+00:00"
     },
     {
       "source_name": "OFFICIAL: WB Partners TG",
@@ -286,7 +298,7 @@
       "link": "https://t.me/wbsellerofficial/7013",
       "published_at": "2026-12-04T08:58:01+00:00",
       "content_hash": "3d983b3dc31e5cfa543f3a05f3c5f0135e3d1cdbc03e387eed27e5d81baff188",
-      "fetched_at": "2026-12-09T01:25:21.256320+00:00"
+      "fetched_at": "2026-12-09T13:26:32.359894+00:00"
     },
     {
       "source_name": "OFFICIAL: Ozon Marketplace TG",
@@ -298,7 +310,7 @@
       "link": "https://t.me/ozonmarketplace/3396",
       "published_at": "2026-12-04T08:38:12+00:00",
       "content_hash": "ac83bb5a6b9157c5964c7576e676812730a120b40a3a0a7b1bc37257d0605c85",
-      "fetched_at": "2026-12-09T01:25:20.506210+00:00"
+      "fetched_at": "2026-12-09T13:26:31.854152+00:00"
     },
     {
       "source_name": "OFFICIAL: Yandex Market API TG",
@@ -310,7 +322,7 @@
       "link": "https://t.me/yandex_market_api/301",
       "published_at": "2026-12-04T04:14:41+00:00",
       "content_hash": "d7d21fb422766697fed09368ed30c1693ee0a553aad469472c3460a2815251ac",
-      "fetched_at": "2026-12-09T01:25:23.126712+00:00"
+      "fetched_at": "2026-12-09T13:26:33.687752+00:00"
     },
     {
       "source_name": "OFFICIAL: Ozon Marketplace TG",
@@ -322,7 +334,7 @@
       "link": "https://t.me/ozonmarketplace/3395",
       "published_at": "2026-12-03T14:30:45+00:00",
       "content_hash": "6922876c59d41409a3a033ae5564afe5d9366b72dd8c907e35ba817e4ce1793e",
-      "fetched_at": "2026-12-09T01:25:20.506013+00:00"
+      "fetched_at": "2026-12-09T13:26:31.853853+00:00"
     },
     {
       "source_name": "OFFICIAL: WB API Notifications TG",
@@ -334,7 +346,7 @@
       "link": "https://t.me/wb_api_notifications/506",
       "published_at": "2026-12-03T14:10:29+00:00",
       "content_hash": "56ef9acd5b3fbc62b33f318e0650dbb23e7537d7f74e18862191987f0a649fdb",
-      "fetched_at": "2026-12-09T01:25:21.870427+00:00"
+      "fetched_at": "2026-12-09T13:26:32.794565+00:00"
     },
     {
       "source_name": "OFFICIAL: WB Partners TG",
@@ -346,7 +358,7 @@
       "link": "https://t.me/wbsellerofficial/7011",
       "published_at": "2026-12-03T12:03:54+00:00",
       "content_hash": "fda3fe6ceec052909f61c13ebbb3a9358b91db048e166fc8531629533f7d44bb",
-      "fetched_at": "2026-12-09T01:25:21.256006+00:00"
+      "fetched_at": "2026-12-09T13:26:32.359442+00:00"
     },
     {
       "source_name": "OFFICIAL: WB Partners TG",
@@ -358,7 +370,7 @@
       "link": "https://t.me/wbsellerofficial/7010",
       "published_at": "2026-12-03T11:00:59+00:00",
       "content_hash": "769b533d088e7699ada941ef123103addbb70168b441a5c05c5ddf09534f5f72",
-      "fetched_at": "2026-12-09T01:25:21.255783+00:00"
+      "fetched_at": "2026-12-09T13:26:32.359095+00:00"
     },
     {
       "source_name": "OFFICIAL: WB Partners TG",
@@ -370,7 +382,7 @@
       "link": "https://t.me/wbsellerofficial/7008",
       "published_at": "2026-12-03T08:27:55+00:00",
       "content_hash": "4a1c8b0fc3b237edf33821f1267b51980128f4f32a7a2d94c521d9b7d7edb2c0",
-      "fetched_at": "2026-12-09T01:25:21.255470+00:00"
+      "fetched_at": "2026-12-09T13:26:32.358602+00:00"
     },
     {
       "source_name": "OFFICIAL: Ozon Marketplace TG",
@@ -382,7 +394,7 @@
       "link": "https://t.me/ozonmarketplace/3393",
       "published_at": "2026-12-03T08:00:09+00:00",
       "content_hash": "9d0f9a962c6d68d760a0c968b4243c4ac37926d2bcd69fc075a64279519a995e",
-      "fetched_at": "2026-12-09T01:25:20.505535+00:00"
+      "fetched_at": "2026-12-09T13:26:31.853103+00:00"
     },
     {
       "source_name": "OFFICIAL: Ozon Marketplace TG",
@@ -394,7 +406,7 @@
       "link": "https://t.me/ozonmarketplace/3392",
       "published_at": "2026-12-02T16:16:54+00:00",
       "content_hash": "68dab5e25e5d44d706dd326f8688ae390dc87ec401dd14fb25bc474c4817c554",
-      "fetched_at": "2026-12-09T01:25:20.505335+00:00"
+      "fetched_at": "2026-12-09T13:26:31.852805+00:00"
     },
     {
       "source_name": "OFFICIAL: Ozon Marketplace TG",
@@ -406,19 +418,7 @@
       "link": "https://t.me/ozonmarketplace/3391",
       "published_at": "2026-12-02T13:16:35+00:00",
       "content_hash": "6589d7052bf7387d0936cda31e125b724627ecaca9f3ac128d0d13325586da46",
-      "fetched_at": "2026-12-09T01:25:20.505141+00:00"
-    },
-    {
-      "source_name": "OFFICIAL: WB Partners TG",
-      "username": "wbsellerofficial",
-      "marketplace": "wildberries",
-      "post_id": "7006",
-      "title": "👌 👌 Как зумеры покупают: сравнивают цены, планируют расходы и копят. Аналитика от сервиса RWB Исследования Для молодых покупателей важнее качество, срок службы и выгодная цена. Пер...",
-      "text": "👌 👌 Как зумеры покупают: сравнивают цены, планируют расходы и копят. Аналитика от сервиса RWB Исследования Для молодых покупателей важнее качество, срок службы и выгодная цена. Перед покупкой они сравнивают варианты, а трендам и рекомендациям блогеров доверяют не все. Для селлеров это повод делать ставку на понятную ценность товара: подробно показывать характеристики и объяснять, за что покупатель платит. Таковы результаты исследования среди россиян 18–28 лет. Ключевые цифры — на карточках. WB Партнёры: в МАХ и WB Chat",
-      "link": "https://t.me/wbsellerofficial/7006",
-      "published_at": "2026-12-02T09:40:59+00:00",
-      "content_hash": "b289cbc4635c86a4b7c9e7d29d4d1bc1fa9b3b69ca3e839129c86abf0c867f57",
-      "fetched_at": "2026-12-09T01:25:21.255259+00:00"
+      "fetched_at": "2026-12-09T13:26:31.852550+00:00"
     },
     {
       "source_name": "OFFICIAL: WB API Notifications TG",
@@ -430,7 +430,7 @@
       "link": "https://t.me/wb_api_notifications/504",
       "published_at": "2026-12-02T08:55:40+00:00",
       "content_hash": "8b5a4a5f9892f68fecc1a4251fa2052d329fbee53cc9bbd167b54006a91da11f",
-      "fetched_at": "2026-12-09T01:25:21.870050+00:00"
+      "fetched_at": "2026-12-09T13:26:32.794014+00:00"
     },
     {
       "source_name": "OFFICIAL: Ozon Marketplace TG",
@@ -442,7 +442,7 @@
       "link": "https://t.me/ozonmarketplace/3390",
       "published_at": "2026-12-01T14:26:18+00:00",
       "content_hash": "6ec0c25c167e5b7c85ec2348afe6facd3ac0e43b6b7c3e48908176e98669a85a",
-      "fetched_at": "2026-12-09T01:25:20.504906+00:00"
+      "fetched_at": "2026-12-09T13:26:31.852179+00:00"
     },
     {
       "source_name": "OFFICIAL: Yandex Market Sellers TG",
@@ -454,7 +454,7 @@
       "link": "https://t.me/market_marketplace/2869",
       "published_at": "2026-12-01T14:00:55+00:00",
       "content_hash": "85aa91cc697fea26d2d845921825c0544a146b0acdad814f8eb0ddf5a4315882",
-      "fetched_at": "2026-12-09T01:25:22.525726+00:00"
+      "fetched_at": "2026-12-09T13:26:33.285746+00:00"
     },
     {
       "source_name": "OFFICIAL: Yandex Market API TG",
@@ -466,7 +466,7 @@
       "link": "https://t.me/yandex_market_api/300",
       "published_at": "2026-12-01T12:27:41+00:00",
       "content_hash": "14f7336259aa391153c358c62e34cd6e9c9f1f128acb45df9f7f9b5b7e912492",
-      "fetched_at": "2026-12-09T01:25:23.126533+00:00"
+      "fetched_at": "2026-12-09T13:26:33.687493+00:00"
     },
     {
       "source_name": "OFFICIAL: Ozon Marketplace TG",
@@ -478,7 +478,7 @@
       "link": "https://t.me/ozonmarketplace/3385",
       "published_at": "2026-12-01T11:16:10+00:00",
       "content_hash": "439620db3b7396069e2c1d0b313167835d0c858eff9fb5c2e3ee912e812eef67",
-      "fetched_at": "2026-12-09T01:25:20.504598+00:00"
+      "fetched_at": "2026-12-09T13:26:31.851709+00:00"
     },
     {
       "source_name": "OFFICIAL: Yandex Market Sellers TG",
@@ -490,7 +490,7 @@
       "link": "https://t.me/market_marketplace/2868",
       "published_at": "2026-11-30T14:05:16+00:00",
       "content_hash": "8dfb96b555972614a953ea7404454c8a9b1d58e0fe35cc84b5a650cb2f3a25d1",
-      "fetched_at": "2026-12-09T01:25:22.525223+00:00"
+      "fetched_at": "2026-12-09T13:26:33.285059+00:00"
     },
     {
       "source_name": "OFFICIAL: Yandex Market Sellers TG",
@@ -502,7 +502,7 @@
       "link": "https://t.me/market_marketplace/2867",
       "published_at": "2026-11-27T14:50:25+00:00",
       "content_hash": "2c85583905b164b797613acaaf0eaecc06ad1c0c01d7a3122a614f04b7c55191",
-      "fetched_at": "2026-12-09T01:25:22.524990+00:00"
+      "fetched_at": "2026-12-09T13:26:33.284746+00:00"
     },
     {
       "source_name": "OFFICIAL: WB API Notifications TG",
@@ -514,7 +514,7 @@
       "link": "https://t.me/wb_api_notifications/503",
       "published_at": "2026-11-25T09:29:07+00:00",
       "content_hash": "80bcca8d4bc7a377f90f224bbbd7c4e7df5d383b7c2a3ba0364a93c34a0d4803",
-      "fetched_at": "2026-12-09T01:25:21.869824+00:00"
+      "fetched_at": "2026-12-09T13:26:32.793685+00:00"
     },
     {
       "source_name": "OFFICIAL: Yandex Market API TG",
@@ -526,7 +526,7 @@
       "link": "https://t.me/yandex_market_api/298",
       "published_at": "2026-11-25T09:18:21+00:00",
       "content_hash": "a2b629b571dea98b31517b05b265da52d44ed176124a2044ea6e72e77dfefdb9",
-      "fetched_at": "2026-12-09T01:25:23.126201+00:00"
+      "fetched_at": "2026-12-09T13:26:33.687029+00:00"
     },
     {
       "source_name": "OFFICIAL: Yandex Market API TG",
@@ -538,7 +538,7 @@
       "link": "https://t.me/yandex_market_api/299",
       "published_at": "2026-11-25T09:18:21+00:00",
       "content_hash": "0b8763e8f83de40e26f2b91911a019d0cb6fc8c69876ddd3e1ea601f08316dbc",
-      "fetched_at": "2026-12-09T01:25:23.126382+00:00"
+      "fetched_at": "2026-12-09T13:26:33.687283+00:00"
     },
     {
       "source_name": "OFFICIAL: WB API Notifications TG",
@@ -550,7 +550,7 @@
       "link": "https://t.me/wb_api_notifications/502",
       "published_at": "2026-11-24T15:09:13+00:00",
       "content_hash": "76cadc7974ce7832cf67577a515c6d0590b179dae3d65561de3fc4c2b1e90e7b",
-      "fetched_at": "2026-12-09T01:25:21.869615+00:00"
+      "fetched_at": "2026-12-09T13:26:32.793378+00:00"
     },
     {
       "source_name": "OFFICIAL: Yandex Market API TG",
@@ -562,7 +562,7 @@
       "link": "https://t.me/yandex_market_api/297",
       "published_at": "2026-11-24T11:58:12+00:00",
       "content_hash": "bb5030ead4f16b13ae45e7183f01f0b0fa7dc639dcb62c99ea3e78945927752f",
-      "fetched_at": "2026-12-09T01:25:23.126054+00:00"
+      "fetched_at": "2026-12-09T13:26:33.686812+00:00"
     },
     {
       "source_name": "OFFICIAL: Yandex Market API TG",
@@ -574,7 +574,7 @@
       "link": "https://t.me/yandex_market_api/296",
       "published_at": "2026-11-20T07:09:41+00:00",
       "content_hash": "b3b2603fb7349572912e278d11654828693503fe6790cd094b84a6e053d600af",
-      "fetched_at": "2026-12-09T01:25:23.125837+00:00"
+      "fetched_at": "2026-12-09T13:26:33.686498+00:00"
     },
     {
       "source_name": "OFFICIAL: Yandex Market Sellers TG",
@@ -586,7 +586,7 @@
       "link": "https://t.me/market_marketplace/2864",
       "published_at": "2026-11-19T14:55:35+00:00",
       "content_hash": "2635e30d6d058051a0bf2fe4db110ef08f345afa95040b8419d8188b3c696bcf",
-      "fetched_at": "2026-12-09T01:25:22.524435+00:00"
+      "fetched_at": "2026-12-09T13:26:33.283893+00:00"
     },
     {
       "source_name": "OFFICIAL: Yandex Market Sellers TG",
@@ -598,7 +598,7 @@
       "link": "https://t.me/market_marketplace/2863",
       "published_at": "2026-11-19T10:27:53+00:00",
       "content_hash": "e5081d82824aebad77e63e1b895e669e9bff01184eea31ccfa93a48fc0343a1f",
-      "fetched_at": "2026-12-09T01:25:22.524203+00:00"
+      "fetched_at": "2026-12-09T13:26:33.283569+00:00"
     },
     {
       "source_name": "OFFICIAL: WB API Notifications TG",
@@ -610,7 +610,7 @@
       "link": "https://t.me/wb_api_notifications/501",
       "published_at": "2026-11-19T09:52:33+00:00",
       "content_hash": "688a82cc19a292a5b70ae84ca76d9b3df6bdbcb5d0034112b205207f9be3ee0d",
-      "fetched_at": "2026-12-09T01:25:21.869452+00:00"
+      "fetched_at": "2026-12-09T13:26:32.793130+00:00"
     },
     {
       "source_name": "OFFICIAL: Yandex Market Sellers TG",
@@ -622,7 +622,7 @@
       "link": "https://t.me/market_marketplace/2862",
       "published_at": "2026-11-18T14:26:22+00:00",
       "content_hash": "91fbb790031aa99c1342fbb58592be5c38bdee1cd86d8133a74fce4184baedf9",
-      "fetched_at": "2026-12-09T01:25:22.524061+00:00"
+      "fetched_at": "2026-12-09T13:26:33.283352+00:00"
     },
     {
       "source_name": "OFFICIAL: WB API Notifications TG",
@@ -634,7 +634,7 @@
       "link": "https://t.me/wb_api_notifications/500",
       "published_at": "2026-11-18T07:15:05+00:00",
       "content_hash": "13cb656f603643c236561d7377cba790aacf7ef1b93f878b856bec5fa8de1415",
-      "fetched_at": "2026-12-09T01:25:21.869201+00:00"
+      "fetched_at": "2026-12-09T13:26:32.792798+00:00"
     },
     {
       "source_name": "OFFICIAL: WB API Notifications TG",
@@ -646,7 +646,7 @@
       "link": "https://t.me/wb_api_notifications/499",
       "published_at": "2026-11-16T14:02:58+00:00",
       "content_hash": "8408ef606924ab9f86625388824abbee82fbb06aee9eaff6f0d4a93aa369277b",
-      "fetched_at": "2026-12-09T01:25:21.868955+00:00"
+      "fetched_at": "2026-12-09T13:26:32.792451+00:00"
     },
     {
       "source_name": "OFFICIAL: WB API Notifications TG",
@@ -658,7 +658,7 @@
       "link": "https://t.me/wb_api_notifications/498",
       "published_at": "2026-11-16T12:01:10+00:00",
       "content_hash": "fe050847be0f4fd816f33589b9ce3f39f49d4f3380f753b6d6e6853bd62ba0d8",
-      "fetched_at": "2026-12-09T01:25:21.868787+00:00"
+      "fetched_at": "2026-12-09T13:26:32.792190+00:00"
     },
     {
       "source_name": "OFFICIAL: WB API Notifications TG",
@@ -670,7 +670,7 @@
       "link": "https://t.me/wb_api_notifications/497",
       "published_at": "2026-11-16T11:21:34+00:00",
       "content_hash": "8869a537bb2444766d55584e5f52ee6fef5072c721670f676f1f03ad3d01b970",
-      "fetched_at": "2026-12-09T01:25:21.868569+00:00"
+      "fetched_at": "2026-12-09T13:26:32.791863+00:00"
     },
     {
       "source_name": "OFFICIAL: WB API Notifications TG",
@@ -682,7 +682,7 @@
       "link": "https://t.me/wb_api_notifications/496",
       "published_at": "2026-11-12T15:02:43+00:00",
       "content_hash": "31187f014ea33ff822d98a67fa95623513a631c1d7b447b635057817c5964fa7",
-      "fetched_at": "2026-12-09T01:25:21.868424+00:00"
+      "fetched_at": "2026-12-09T13:26:32.791654+00:00"
     },
     {
       "source_name": "OFFICIAL: WB API Notifications TG",
@@ -694,7 +694,7 @@
       "link": "https://t.me/wb_api_notifications/495",
       "published_at": "2026-11-12T12:36:15+00:00",
       "content_hash": "8d5661f986648f20bccb286ef86f0c9991de388d289112f56930a68b7759d157",
-      "fetched_at": "2026-12-09T01:25:21.868165+00:00"
+      "fetched_at": "2026-12-09T13:26:32.791282+00:00"
     },
     {
       "source_name": "OFFICIAL: Yandex Market API TG",
@@ -706,7 +706,7 @@
       "link": "https://t.me/yandex_market_api/295",
       "published_at": "2026-11-12T09:25:00+00:00",
       "content_hash": "295144824da87576358146baa281104ad26b85b818e0d083ef6856cafffa4228",
-      "fetched_at": "2026-12-09T01:25:23.125662+00:00"
+      "fetched_at": "2026-12-09T13:26:33.686228+00:00"
     },
     {
       "source_name": "OFFICIAL: Yandex Market Sellers TG",
@@ -718,7 +718,7 @@
       "link": "https://t.me/market_marketplace/2859",
       "published_at": "2026-11-11T10:43:35+00:00",
       "content_hash": "62af1ab2ad23aa1b353eadaa2fa5e8b2261b794d058aab8b90b9d3e65a344129",
-      "fetched_at": "2026-12-09T01:25:22.523676+00:00"
+      "fetched_at": "2026-12-09T13:26:33.282751+00:00"
     },
     {
       "source_name": "OFFICIAL: WB API Notifications TG",
@@ -730,7 +730,7 @@
       "link": "https://t.me/wb_api_notifications/494",
       "published_at": "2026-11-09T10:23:09+00:00",
       "content_hash": "3a7a419f56e1888d8a4fb22b98ac5328cf79faf23dcfc824d7517caff931f5b6",
-      "fetched_at": "2026-12-09T01:25:21.867979+00:00"
+      "fetched_at": "2026-12-09T13:26:32.790992+00:00"
     },
     {
       "source_name": "OFFICIAL: WB API Notifications TG",
@@ -742,7 +742,7 @@
       "link": "https://t.me/wb_api_notifications/493",
       "published_at": "2026-11-03T15:00:54+00:00",
       "content_hash": "14eee87ba44483beedda38b125d48a46722ebc222cc01d966872eb0ce7f11b2c",
-      "fetched_at": "2026-12-09T01:25:21.867758+00:00"
+      "fetched_at": "2026-12-09T13:26:32.790658+00:00"
     },
     {
       "source_name": "OFFICIAL: WB API Notifications TG",
@@ -754,7 +754,7 @@
       "link": "https://t.me/wb_api_notifications/492",
       "published_at": "2026-11-02T08:08:52+00:00",
       "content_hash": "d8b3033dee1ef362a409c4dbb4d47871561800fa48566739d705bdb746839fd1",
-      "fetched_at": "2026-12-09T01:25:21.867599+00:00"
+      "fetched_at": "2026-12-09T13:26:32.790421+00:00"
     },
     {
       "source_name": "OFFICIAL: WB API Notifications TG",
@@ -766,7 +766,7 @@
       "link": "https://t.me/wb_api_notifications/491",
       "published_at": "2026-10-29T13:01:37+00:00",
       "content_hash": "de35ab5f10d8aa6c02814d8bfd461e7bddd48ea8b0b270505a531c27ab8794b6",
-      "fetched_at": "2026-12-09T01:25:21.867375+00:00"
+      "fetched_at": "2026-12-09T13:26:32.790086+00:00"
     },
     {
       "source_name": "OFFICIAL: Yandex Market API TG",
@@ -778,7 +778,7 @@
       "link": "https://t.me/yandex_market_api/293",
       "published_at": "2026-10-29T00:01:58+00:00",
       "content_hash": "f98403d551473670ea097745f9dd8122576f9be68eb261c0271c6bcf4c456559",
-      "fetched_at": "2026-12-09T01:25:23.125406+00:00"
+      "fetched_at": "2026-12-09T13:26:33.685853+00:00"
     },
     {
       "source_name": "OFFICIAL: Yandex Market API TG",
@@ -790,7 +790,7 @@
       "link": "https://t.me/yandex_market_api/294",
       "published_at": "2026-10-29T00:01:58+00:00",
       "content_hash": "30fe8ee243ff90539580a6ea45158378815bb972ffba7354493b12af3c7f2ba6",
-      "fetched_at": "2026-12-09T01:25:23.125528+00:00"
+      "fetched_at": "2026-12-09T13:26:33.686034+00:00"
     },
     {
       "source_name": "OFFICIAL: Yandex Market API TG",
@@ -802,7 +802,7 @@
       "link": "https://t.me/yandex_market_api/292",
       "published_at": "2026-10-28T15:11:26+00:00",
       "content_hash": "b0773168b1d47ab1f65fff894b81cc7ac7a2128b50e85f50a8164d3c43ba3612",
-      "fetched_at": "2026-12-09T01:25:23.125254+00:00"
+      "fetched_at": "2026-12-09T13:26:33.685634+00:00"
     },
     {
       "source_name": "OFFICIAL: WB API Notifications TG",
@@ -814,7 +814,7 @@
       "link": "https://t.me/wb_api_notifications/490",
       "published_at": "2026-10-27T12:28:03+00:00",
       "content_hash": "a98f53646a02979a919162c63bb0a0d2e11f886f07544ce2ba9af8580d5f9e7a",
-      "fetched_at": "2026-12-09T01:25:21.867167+00:00"
+      "fetched_at": "2026-12-09T13:26:32.789804+00:00"
     },
     {
       "source_name": "OFFICIAL: WB API Notifications TG",
@@ -826,7 +826,7 @@
       "link": "https://t.me/wb_api_notifications/489",
       "published_at": "2026-10-21T13:58:35+00:00",
       "content_hash": "e54403e93750a83c4e78366258d51b3bd078cb31b7684bc579cffc6d71ce188b",
-      "fetched_at": "2026-12-09T01:25:21.866980+00:00"
+      "fetched_at": "2026-12-09T13:26:32.789519+00:00"
     },
     {
       "source_name": "OFFICIAL: WB API Notifications TG",
@@ -838,19 +838,7 @@
       "link": "https://t.me/wb_api_notifications/488",
       "published_at": "2026-10-20T13:44:51+00:00",
       "content_hash": "68ca5be62c63ae984526f65d3fd7659a79652143bc32158e146e40af09d4dae9",
-      "fetched_at": "2026-12-09T01:25:21.866775+00:00"
-    },
-    {
-      "source_name": "OFFICIAL: WB API Notifications TG",
-      "username": "wb_api_notifications",
-      "marketplace": "wildberries",
-      "post_id": "487",
-      "title": "#fbs Трек-номер для трансграничных поставок В ответ метода GET /api/v3/orders добавили поле trackNumber с информацией о трек-номере для трансграничных поставок. 📖 Журнал изменений...",
-      "text": "#fbs Трек-номер для трансграничных поставок В ответ метода GET /api/v3/orders добавили поле trackNumber с информацией о трек-номере для трансграничных поставок. 📖 Журнал изменений WB API 💬 Сообщество WB API С уважением, команда WB API 🔗 Наш канал в WB Chat Track Number for Cross-Border In the response of the GET /api/v3/orders method added the trackNumber field for Cross-Border. 📖 WB API Release Notes Best regards, WB API team",
-      "link": "https://t.me/wb_api_notifications/487",
-      "published_at": "2026-10-15T14:44:29+00:00",
-      "content_hash": "00223547c879780dae5e5eb0bf07d1f89a0ee7067bbc71284472410edde2eff0",
-      "fetched_at": "2026-12-09T01:25:21.866520+00:00"
+      "fetched_at": "2026-12-09T13:26:32.789159+00:00"
     },
     {
       "source_name": "OFFICIAL: Yandex Market API TG",
@@ -862,7 +850,7 @@
       "link": "https://t.me/yandex_market_api/290",
       "published_at": "2026-10-07T00:01:04+00:00",
       "content_hash": "8783e6ee41a4f59e3bb25bed25535c0a7d09c448ff160996dbc4a4055ae8d9f6",
-      "fetched_at": "2026-12-09T01:25:23.125042+00:00"
+      "fetched_at": "2026-12-09T13:26:33.685367+00:00"
     },
     {
       "source_name": "OFFICIAL: Yandex Market API TG",
@@ -874,7 +862,7 @@
       "link": "https://t.me/yandex_market_api/289",
       "published_at": "2026-10-05T12:59:16+00:00",
       "content_hash": "bfdbee335ab0ac42b84054ed66672b8fad9ac9b3c8a32d66f9ba1cc9fdbfa401",
-      "fetched_at": "2026-12-09T01:25:23.124879+00:00"
+      "fetched_at": "2026-12-09T13:26:33.685121+00:00"
     },
     {
       "source_name": "OFFICIAL: WB Partners TG",
@@ -886,7 +874,7 @@
       "link": "https://t.me/wbsellerofficial/7012",
       "published_at": "",
       "content_hash": "7b30bc6c1c7a1420b227b841902e286a3d8e9ed01784be64a7ed5372aabc9c43",
-      "fetched_at": "2026-12-09T01:25:21.256154+00:00"
+      "fetched_at": "2026-12-09T13:26:32.359664+00:00"
     },
     {
       "source_name": "OFFICIAL: WB Partners TG",
@@ -898,7 +886,7 @@
       "link": "https://t.me/wbsellerofficial/7016",
       "published_at": "",
       "content_hash": "fd93feadb20f7ad5c44558d555ae4a2466f883525f949d73fa1bedb7b37b12d1",
-      "fetched_at": "2026-12-09T01:25:21.256865+00:00"
+      "fetched_at": "2026-12-09T13:26:32.360693+00:00"
     },
     {
       "source_name": "OFFICIAL: WB Partners TG",
@@ -910,7 +898,7 @@
       "link": "https://t.me/wbsellerofficial/7021",
       "published_at": "",
       "content_hash": "33701928d8a32cb4e46783c0a2ef436ae868b0609f9c5bdef7f90db0f38cf90a",
-      "fetched_at": "2026-12-09T01:25:21.258069+00:00"
+      "fetched_at": "2026-12-09T13:26:32.362450+00:00"
     },
     {
       "source_name": "OFFICIAL: Yandex Market Sellers TG",
@@ -922,7 +910,7 @@
       "link": "https://t.me/market_marketplace/2866",
       "published_at": "",
       "content_hash": "899110ed109a0c8fc82deb660e63cd433db568ea94e123b65d892b2d97c127a5",
-      "fetched_at": "2026-12-09T01:25:22.524761+00:00"
+      "fetched_at": "2026-12-09T13:26:33.284413+00:00"
     }
   ]
 }
